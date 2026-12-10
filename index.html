@@ -20,7 +20,8 @@ p{color:var(--mut)}
 .cap,.eyebrow{font-size:var(--fs-cap);color:var(--mut)}
 .eyebrow{letter-spacing:.26em;text-transform:uppercase;color:var(--acc2);font-weight:500;display:block;margin-bottom:14px}
 .wrap{max-width:1100px;width:100%;margin:0 auto;padding:0 24px;text-align:center}
-section{min-height:100svh;display:flex;align-items:center;justify-content:center;padding:100px 0 70px;position:relative;overflow:hidden}
+section{display:flex;align-items:center;justify-content:center;padding:clamp(48px,7svh,84px) 0;position:relative;overflow:hidden}
+@media(max-width:720px){section{padding:44px 0}}
 .head{max-width:520px;margin:0 auto 44px}
 .glass{background:var(--glass);backdrop-filter:blur(22px) saturate(160%);-webkit-backdrop-filter:blur(22px) saturate(160%);border:1px solid var(--bd);box-shadow:var(--sh);border-radius:26px}
 .blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;z-index:0;animation:float 14s ease-in-out infinite alternate;pointer-events:none}
@@ -216,7 +217,7 @@ footer .copy{margin-top:44px;padding-top:20px;border-top:1px solid rgba(255,255,
   </div>
 </section>
 
-<section id="cta" style="min-height:70svh">
+<section id="cta">
   <div class="wrap"><div class="glass box rv">
     <div class="blob" style="width:260px;height:260px;background:#e6c2a6;left:-60px;top:-60px;z-index:0"></div>
     <h2>Quer experimentar sua <em>melhor versão</em>?</h2>
